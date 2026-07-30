@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Food Corner</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Contact Us</h2>
+
+    <p>📍 Karachi, Pakistan</p>
+    <p>📞 +92 300 1234567</p>
+    <p>✉️ foodcorner@email.com</p>
+
+    <br>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <br><br>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+        <br><br>
+
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

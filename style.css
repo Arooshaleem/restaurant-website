@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#FFF8E8,#F5E6CC,#E8D5B7);
+    color:#2C1810;
+}
+
+header{
+    background:linear-gradient(90deg,#5C2E00,#A0522D,#D2691E);
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero h2{
+    color:#7B3F00;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+button{
+    background:#B22222;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#8B0000;
+}
+
+.menu-item{
+    background:white;
+    width:320px;
+    margin:25px auto;
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.menu-item:hover{
+    transform:translateY(-8px);
+}
+
+.menu-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.menu-item h3{
+    color:#8B4513;
+    margin:12px 0;
+}
+
+.menu-item p{
+    color:#B22222;
+    font-weight:bold;
+}
